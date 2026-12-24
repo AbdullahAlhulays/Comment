@@ -2,11 +2,11 @@
 
 > **Live product:** https://comment.sa/
 >
-> **Company:** [Comment on LinkedIn](https://www.linkedin.com/company/comment-sa)
+> **GitHub organization:** https://github.com/comment-sa
 >
 > **Note:** This repository is a public case study only. The product source code is private and is not included here.
 
-Comment is an AI-powered platform for managing social media comments and Google Reviews in Saudi Arabia, built for brands, restaurants, and stores. As Comment describes it publicly: "Discover sales opportunities, track complaints, and understand your customers."
+Comment is an AI-powered platform for managing social media comments and Google Reviews in Saudi Arabia, built for brands, restaurants, and stores: discover sales opportunities, track complaints, and understand your customers.
 
 ## Problem
 
@@ -49,18 +49,18 @@ Listed as coming soon: Facebook, Salla, Zid, and LinkedIn.
 
 ## Tech Stack & Tools
 
-Publicly shared stack and tools:
+General stack only:
 
-- **Next.js** — web application framework.
-- **AI classification** — automatic categorization of comments and reviews; Comment is listed in the Artificial Intelligence industry on LinkedIn.
+- **Next.js** with **TypeScript** — web application and frontend.
+- **Python** — backend services and the AI classification model.
+- **Jupyter Notebook** — model experimentation and analysis.
+- **AI classification** — automatic categorization of comments and reviews.
 - **Platform integrations** — Instagram, TikTok, X, YouTube, and Google Reviews connected into a single inbox.
-
-No other internal tools or implementation details are disclosed here.
 
 ## Links
 
 - Website: https://comment.sa/
-- LinkedIn: https://www.linkedin.com/company/comment-sa
+- GitHub organization: https://github.com/comment-sa
 
 ---
 
